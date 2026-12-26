@@ -1808,7 +1808,7 @@ var ICSS='.rx-rmap a.rx-rm{text-decoration:none;cursor:pointer;color:#5f4a30;bor
 +'.wn-in a:hover,.wn-in a:focus-visible{background:#f5e6c8;outline:0}'
 +'@keyframes wnf{0%{box-shadow:0 0 0 5px rgba(184,134,11,.5)}100%{box-shadow:0 0 0 5px rgba(184,134,11,0)}}.wn-flash{animation:wnf 1.6s ease-out 1;border-radius:8px}'
 +'@media(max-width:700px){.wn-in{font-size:15.5px}.wn-in a{padding:6px 12px}.rx-rmap a.rx-rm{padding:7px 13px}}';
-var NAME=[['rx-src','原典'],['rx-rdc','逐句對讀'],['rx-ly','論義提要'],['rx-do','試著做'],['rx-qa','讀後自測'],['rx-fig','圖解']];
+var NAME=[['rx-src','原典'],['rx-rdc','逐句對讀'],['rx-ly','論義提要'],['rx-do','試著做'],['rx-qa','讀後自測'],['rx-end','讀完這一節'],['rx-fig','圖解']];
 function kind(e){
   var c=e.classList;if(!c)return null;
   if(c.contains('rx-guide')){var l=tx(e.querySelector('.rx-lbl')).replace(/\s/g,'');return l.indexOf('地圖')>=0?'先看地圖':l.indexOf('鑰匙')>=0?'讀法鑰匙':null;}
